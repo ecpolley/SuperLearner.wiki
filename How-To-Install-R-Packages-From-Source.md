@@ -5,7 +5,7 @@ Go read [**Writing R Extensions.pdf**](http://cran.r-project.org/doc/manuals/R-e
 Links to HTML instead of PDF for above links:
 
 - [**Writing R Extensions**](http://cran.r-project.org/doc/manuals/R-exts.html)
-- [**R Installation and Administration**](http://cran.r-project.org/doc/manuals/R-admin.pdf)
+- [**R Installation and Administration**](http://cran.r-project.org/doc/manuals/R-admin.html)
 
 ---
 
