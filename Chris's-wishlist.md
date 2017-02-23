@@ -1,44 +1,69 @@
-This is @ck37's draft wishlist, generally under revision.
+This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 
-SuperLearner Improvements
+**Learners**
 
-- Learner: kernel SVM - need to clean up and submit PR
+- New learner: kernel SVM - need to clean up and submit PR
+- SL.glmnet: needs to pass "..." to cv.glmnet, e.g. to tweak maxiter.
+   * SL.caret also needs to pass through the "..."
+- Fix xgboost from saving its model to disk, or at least investigate more. May have replicability issues.
+
+**Reporting**
+
 - SuperLearner: SE of risk estimate for learners in the results table, just like CV.SL.
     * See ck37r::sl_stderr
+- Weight table for CV.SuperLearner (see ck37r::cvsl_weights)
+- Better default output for print.CV.SuperLearner
+- Overfitting diagnostic(s)
+
+**Visualization**
+
 - SuperLearner: plot just like CV.SuperLearner but without SL and Discrete SL.
     * Working code in ck37r::plot.SuperLearner
     * Could plot empirical risk for SL and Discrete SL, but warn about bias
+- Partial dependence plots and/or individual conditional expectation
+- CV.SuperLearner plot should insert the # of folds, rather than print "V-Fold".
+
+**Methodology**
+
+- Support for repeated cross-validation
+   - And ability to add repeats after the initial fit.
 - sl_fit_libraries and sl_analyze_libraries for fitting & analyzing sets of libraries.
 - Iteratively add learners to the ensemble, esp. for cumulative analysis
-- partial dependence plots and/or individual conditional expectation
-- weight table for CV.SuperLearner (see ck37r::cvsl_weights)
-- SL.glmnet: needs to pass "..." to cv.glmnet, e.g. to tweak maxiter.
-   * SL.caret also needs to pass through the "..."
-- Support for repeated cross-validation
-- Unify parallelization under SuperLearner() - deprecate mcSuperLearner and snowSuperLearner
-- Support nested (external) cross-validation directly within SuperLearner() - deprecate CV.SuperLearner
-- metalearner functions in method.R should be in separate files.
-- metalearner functions need documentation and examples.
-- Progress indicator! (progress package)
-- screening by correlation could be improved for binary outcomes (polychoric).
-- CVFolds and SuperLearner: return an error if cvControl folds is not defined.
-- Rewrite ?SuperLearner help page.
-- RF-style varimp for SL and CV.SL  - although Mark doesn't like this unless via TMLE.
+- RF-style permutation-based variable importance analysis for SL and CV.SL
 - CV.SuperLearner with multiple meta-learners fit for comparison.
    - Also for SuperLearner
-- CV.SuperLearner plot should insert the # of folds, rather than print "V-Fold".
-- Fix learners that save model data in their objects unnecessarily, increasing RAM. (via Jeremy)
-- Fix xgboost from saving its model to disk, or at least investigate more. May have replicability issues.
-- Better default output for print.CV.SuperLearner
-- Time full function execution automatically.
-- Convert ck37/superlearner-guide to a full vignette
-- Time each algorithm, report time and percentage of total computation time.
-- Improve parallelization approach: SL currently parallelizes over each fold, rather than each fold * each learner.
-- SL meta-learner should work even if some learners are NAs.
-- create.Learner() - option to pass in full grid, e.g. when you want to use
-   a restricted set of parameter combinations.
-- Overfitting diagnostic(s)
+- create.Learner() - option to pass in full grid, e.g. when you want to use a restricted set of parameter combinations.
 - Random hyperparameter search, possibly via create.Learner()
+- SL meta-learner should work even if some learners are NAs.
+
+**Architecture**
+
+- Unify parallelization under SuperLearner() - deprecate mcSuperLearner and snowSuperLearner
+- Support nested (external) cross-validation directly within SuperLearner() - deprecate CV.SuperLearner
+- Review function arguments for SuperLearner and CV.SuperLearner
+
+**Usability**
+
+- Progress indicator! (progress package)
+- CVFolds and SuperLearner: return an error if cvControl folds is not defined.
+
+**Quality**
+
+- Metalearner functions in method.R should be in separate files.
+- Metalearner functions need documentation and examples.
+- Rewrite ?SuperLearner help page.
+- Convert ck37/superlearner-guide to a full vignette
+
+**Screeners**
+
+- Screening by correlation could be improved for binary outcomes (polychoric).
+
+**Performance**
+
+- Improve parallelization approach: SL currently parallelizes over each fold, rather than each fold * each learner.
+- Time each algorithm, report time and percentage of total computation time.
+- Fix learners that save model data in their objects unnecessarily, increasing RAM. (via Jeremy)
+- Time full function execution automatically.
 
 ## Low priority
 
