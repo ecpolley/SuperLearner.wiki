@@ -37,6 +37,7 @@ SuperLearner Improvements
 - SL meta-learner should work even if some learners are NAs.
 - create.Learner() - option to pass in full grid, e.g. when you want to use
    a restricted set of parameter combinations.
+- Overfitting diagnostic(s)
 
 ## Low priority
 
