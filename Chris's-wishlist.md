@@ -32,9 +32,11 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - RF-style permutation-based variable importance analysis for SL and CV.SL
 - CV.SuperLearner with multiple meta-learners fit for comparison.
    - Also for SuperLearner
-- create.Learner() - option to pass in full grid, e.g. when you want to use a restricted set of parameter combinations.
+- create.Learner() - option to pass in custom grid, e.g. when you want to use a restricted set of hyperparameter combinations.
 - Random hyperparameter search, possibly via create.Learner()
 - SL meta-learner should work even if some learners are NAs.
+- Multinomial classification - integrate origami wrappers
+
 
 **Architecture**
 
