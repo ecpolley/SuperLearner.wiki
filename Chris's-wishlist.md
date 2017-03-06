@@ -3,10 +3,6 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 **Learners**
 
 - New learner: kernel SVM - need to clean up and submit PR
-- SL.glmnet
-    - Update prediction to handle cases where colnames differ between X and newX (e.g. due to CV-TMLE)
-        - Remove columns in newX not present in X. Any X columns missing in newX can be filled with 0s.
-    - needs to pass "..." to cv.glmnet, e.g. to tweak maxiter.
 - SL.caret
     - needs to pass through the "..."
     - Incorporate some of David Benkeser's changes from [his SL lecture](https://github.com/benkeser/sllecture/blob/master/sllecture.Rmd#combining-super-learner-with-the-caret-package)
