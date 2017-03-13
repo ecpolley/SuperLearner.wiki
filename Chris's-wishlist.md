@@ -2,7 +2,11 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 
 **Learners**
 
-- New learner: kernel SVM - need to clean up and submit PR
+- New learner: kernel SVM - need to clean up and submit PR (IN PROGRESS)
+- New learner: speedglm
+- New learner: ranger
+- h2o wrappers via Erin
+- SL.knn - clean up documentation, stop() for gaussian
 - SL.caret
     - needs to pass through the "..."
     - Incorporate some of David Benkeser's changes from [his SL lecture](https://github.com/benkeser/sllecture/blob/master/sllecture.Rmd#combining-super-learner-with-the-caret-package)
