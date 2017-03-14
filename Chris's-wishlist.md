@@ -3,8 +3,9 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 **Learners**
 
 - New learner: kernel SVM - need to clean up and submit PR (IN PROGRESS)
-- New learner: speedglm
-- New learner: ranger
+- New learner: [speedglm](https://github.com/cran/speedglm)
+- New learner: [ranger](https://github.com/imbs-hl/ranger)
+- New learner: [Rborist](https://github.com/suiji/Arborist)
 - h2o wrappers via Erin
 - SL.knn - clean up documentation, stop() for gaussian
 - SL.caret
