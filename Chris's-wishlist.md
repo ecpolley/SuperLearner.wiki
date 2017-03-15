@@ -57,9 +57,11 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 
 **Quality**
 
+- test_wrapper() to run a battery of standard tests on each wrapper.
+- 90%+ test coverage
 - Metalearner functions in method.R should be in separate files.
 - Metalearner functions need documentation and examples.
-- Rewrite ?SuperLearner help page.
+- Review ?SuperLearner and ?CV.Superlearner.
 - Convert ck37/superlearner-guide to a full vignette
 
 **Screeners**
