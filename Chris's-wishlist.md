@@ -3,7 +3,6 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 **Wrappers**
 
 - New wrapper: [speedglm](https://github.com/cran/speedglm)
-- New wrapper: [ranger](https://github.com/imbs-hl/ranger) - (IN PROGRESS in @ck37's fork)
 - New wrapper: [Rborist](https://github.com/suiji/Arborist)
 - New wrapper: [biglasso](https://github.com/YaohuiZeng/biglasso)
 - h2o wrappers via Erin
