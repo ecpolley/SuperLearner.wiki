@@ -62,7 +62,6 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - Metalearner functions in method.R should be in separate files.
 - Metalearner functions need documentation and examples.
 - Review ?SuperLearner and ?CV.Superlearner.
-- Convert ck37/superlearner-guide to a full vignette
 
 **Screeners**
 
