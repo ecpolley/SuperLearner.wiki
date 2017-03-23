@@ -5,6 +5,8 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - New wrapper: [speedglm](https://github.com/cran/speedglm) - in progress in @ck37's fork
 - New wrapper: [Rborist](https://github.com/suiji/Arborist)
 - New wrapper: [biglasso](https://github.com/YaohuiZeng/biglasso) - PR submitted
+- New wrapper: linear discriminant analysis (MASS::lda)
+- New wrapper: quadratic discriminant analysis (MASS::qda)
 - h2o wrappers via Erin
 - SL.knn - clean up documentation, stop() for gaussian
 - SL.caret
