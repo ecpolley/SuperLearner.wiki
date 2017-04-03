@@ -2,7 +2,6 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 
 **Wrappers**
 
-- New wrapper: [speedglm](https://github.com/cran/speedglm) - PR submitted
 - New wrapper: [Rborist](https://github.com/suiji/Arborist)
 - New wrapper: linear discriminant analysis (MASS::lda)
 - New wrapper: quadratic discriminant analysis (MASS::qda)
