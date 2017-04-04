@@ -7,6 +7,7 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - New wrapper: quadratic discriminant analysis (MASS::qda)
 - New wrapper: naive bayes (klaR and/or e1071)
 - New wrapper: sparsediscrim (https://github.com/ramhiser/sparsediscrim)
+- New wrapper: svmpath
 - h2o wrappers via Erin
 - SL.knn - clean up documentation, stop() for gaussian
 - SL.caret
