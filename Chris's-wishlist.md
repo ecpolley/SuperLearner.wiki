@@ -9,6 +9,7 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - New wrapper: sparsediscrim (https://github.com/ramhiser/sparsediscrim)
 - New wrapper: svmpath
 - h2o wrappers via Erin
+- SL.nnet - expose more key arguments for hyperparameter search
 - SL.knn - clean up documentation, stop() for gaussian
 - SL.caret
     - needs to pass through the "..."
