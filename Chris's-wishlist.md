@@ -7,6 +7,7 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - New wrapper: naive bayes (klaR and/or e1071)
 - New wrapper: sparsediscrim (https://github.com/ramhiser/sparsediscrim)
 - New wrapper: svmpath
+- New wrapper: [extremely randomized trees](https://cran.r-project.org/web/packages/extraTrees/index.html)
 - h2o wrappers via Erin
 - SL.nnet - expose more key arguments for hyperparameter search
 - SL.knn - clean up documentation, stop() for gaussian
