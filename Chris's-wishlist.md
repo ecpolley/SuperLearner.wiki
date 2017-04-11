@@ -3,11 +3,11 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 **Wrappers**
 
 - New wrapper: [Rborist](https://github.com/suiji/Arborist)
-- New wrapper: linear and quadratic discriminant analysis (PR submitted)
-- New wrapper: naive bayes (klaR and/or e1071)
+- New wrapper: naive bayes (klaR and/or e1071; draft is in SuperLearnerExtra)
 - New wrapper: sparsediscrim (https://github.com/ramhiser/sparsediscrim)
 - New wrapper: svmpath
 - New wrapper: [extremely randomized trees](https://cran.r-project.org/web/packages/extraTrees/index.html)
+- New wrapper: [reinforcement learning trees](https://cran.r-project.org/package=RLT)
 - h2o wrappers via Erin
 - SL.nnet - expose more key arguments for hyperparameter search
 - SL.knn - clean up documentation, stop() for gaussian
