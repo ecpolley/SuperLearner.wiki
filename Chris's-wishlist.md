@@ -4,15 +4,15 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 
 - New wrapper: [Rborist](https://github.com/suiji/Arborist)
 - New wrapper: naive bayes (klaR and/or e1071; draft is in SuperLearnerExtra)
+- New wrapper: [dbarts](https://github.com/vdorie/dbarts) - BART implementation not reliant on rJava.
 - New wrapper: sparsediscrim (https://github.com/ramhiser/sparsediscrim)
-- New wrapper: svmpath
+- New wrapper: svmpath - fast SVM
 - New wrapper: [extremely randomized trees](https://cran.r-project.org/web/packages/extraTrees/index.html)
 - New wrapper: [reinforcement learning trees](https://cran.r-project.org/package=RLT)
 - h2o wrappers via Erin
 - SL.nnet - expose more key arguments for hyperparameter search
 - SL.knn - clean up documentation, stop() for gaussian
 - SL.caret
-    - needs to pass through the "..."
     - Incorporate some of David Benkeser's changes from [his SL lecture](https://github.com/benkeser/sllecture/blob/master/sllecture.Rmd#combining-super-learner-with-the-caret-package)
 - Fix xgboost from saving its model to disk, or at least investigate more. May have replicability issues.
 - Best single variable benchmark as described on [Win Vector](http://www.win-vector.com/blog/2015/09/isyourmodelgoingtowork/)
