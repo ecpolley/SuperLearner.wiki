@@ -61,13 +61,18 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - Progress indicator! (progress package)
 - CVFolds and SuperLearner: return an error if cvControl folds is not defined.
 
-**Quality**
+**Quality / Organization**
 
 - test_wrapper() to run a battery of standard tests on each wrapper.
 - 90%+ test coverage
 - Metalearner functions in method.R should be in separate files.
 - Metalearner functions need documentation and examples.
 - Review ?SuperLearner and ?CV.Superlearner.
+- Move all wrappers into R/wrappers
+- Move all screeners into R/screeners
+- Pass [linting](/jimhester/lintr)
+- Convert Rd files to Roxygen
+- Cheatsheet
 
 **Screeners**
 
@@ -79,11 +84,6 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - Time each algorithm, report time and percentage of total computation time.
 - Fix learners that save model data in their objects unnecessarily, increasing RAM. (via Jeremy)
 - Time full function execution automatically.
-
-**Code / Organization**
-- Move all wrappers into R/wrappers
-- Move all screeners into R/screeners
-- Pass [linting](/jimhester/lintr)
 
 ## Low priority
 
