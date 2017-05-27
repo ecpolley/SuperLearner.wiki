@@ -4,6 +4,7 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 
 - New wrappers
     * h2o wrappers via Erin
+    * [LightGBM](https://github.com/Microsoft/LightGBM)
     * [Rborist](https://github.com/suiji/Arborist)
     * [dbarts](https://github.com/vdorie/dbarts) - BART implementation not reliant on rJava.
     * naive bayes (klaR and/or e1071; draft is in SuperLearnerExtra)
