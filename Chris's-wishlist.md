@@ -16,7 +16,6 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - SL.knn - clean up documentation, stop() for gaussian
 - SL.caret
     - Incorporate some of David Benkeser's changes from [his SL lecture](https://github.com/benkeser/sllecture/blob/master/sllecture.Rmd#combining-super-learner-with-the-caret-package)
-- Fix xgboost from saving its model to disk, or at least investigate more. May have replicability issues.
 - Best single variable benchmark as described on [Win Vector](http://www.win-vector.com/blog/2015/09/isyourmodelgoingtowork/)
 
 **Reporting**
