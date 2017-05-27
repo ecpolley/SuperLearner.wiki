@@ -80,6 +80,11 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - Fix learners that save model data in their objects unnecessarily, increasing RAM. (via Jeremy)
 - Time full function execution automatically.
 
+**Code / Organization**
+- Move all wrappers into R/wrappers
+- Move all screeners into R/screeners
+- Pass [linting](/jimhester/lintr)
+
 ## Low priority
 
 - Diversity metrics, e.g. Yule's Q-statistic.
