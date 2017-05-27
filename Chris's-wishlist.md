@@ -2,14 +2,16 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 
 **Wrappers**
 
-- New wrapper: [Rborist](https://github.com/suiji/Arborist)
-- New wrapper: naive bayes (klaR and/or e1071; draft is in SuperLearnerExtra)
-- New wrapper: [dbarts](https://github.com/vdorie/dbarts) - BART implementation not reliant on rJava.
-- New wrapper: sparsediscrim (https://github.com/ramhiser/sparsediscrim)
-- New wrapper: svmpath - fast SVM
-- New wrapper: [extremely randomized trees](https://cran.r-project.org/web/packages/extraTrees/index.html)
-- New wrapper: [reinforcement learning trees](https://cran.r-project.org/package=RLT)
-- h2o wrappers via Erin
+- New wrappers
+    * h2o wrappers via Erin
+    * [Rborist](https://github.com/suiji/Arborist)
+    * [dbarts](https://github.com/vdorie/dbarts) - BART implementation not reliant on rJava.
+    * naive bayes (klaR and/or e1071; draft is in SuperLearnerExtra)
+    * svmpath - fast SVM
+    * [extremely randomized trees](https://cran.r-project.org/web/packages/extraTrees/index.html)
+    * [reinforcement learning trees](https://cran.r-project.org/package=RLT)
+    * [MlBayesOpt](https://github.com/ymattu/MlBayesOpt) versions of xgboost, ranger, svm (assuming the package works ok)
+    * sparsediscrim (https://github.com/ramhiser/sparsediscrim)
 - SL.nnet - expose more key arguments for hyperparameter search
 - SL.knn - clean up documentation, stop() for gaussian
 - SL.caret
