@@ -8,7 +8,6 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
     * [Rborist](https://github.com/suiji/Arborist)
     * mxnet
     * [keras](https://github.com/rstudio/keras)
-    * [dbarts](https://github.com/vdorie/dbarts) - BART implementation not reliant on rJava. **PR SUBMITTED**
     * naive bayes (klaR and/or e1071; draft is in SuperLearnerExtra)
     * svmpath - fast SVM
     * [extremely randomized trees](https://cran.r-project.org/web/packages/extraTrees/index.html)
