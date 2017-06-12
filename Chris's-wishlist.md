@@ -11,6 +11,7 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
     * naive bayes (klaR and/or e1071; draft is in SuperLearnerExtra)
     * svmpath - fast SVM
     * [extremely randomized trees](https://cran.r-project.org/web/packages/extraTrees/index.html)
+    * [mlr](https://github.com/mlr-org/mlr) wrapper, ala caret wrapper (if possible)
     * [reinforcement learning trees](https://cran.r-project.org/package=RLT)
     * [MlBayesOpt](https://github.com/ymattu/MlBayesOpt) versions of xgboost, ranger, svm (assuming the package works ok)
     * sparsediscrim (https://github.com/ramhiser/sparsediscrim)
