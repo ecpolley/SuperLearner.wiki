@@ -39,6 +39,8 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 
 **Methodology**
 
+- SL meta-learner should work even if some learners are NAs.
+- Multinomial classification - integrate origami wrappers
 - Support for repeated cross-validation
    - And ability to add repeats after the initial fit.
 - sl_fit_libraries and sl_analyze_libraries for fitting & analyzing sets of libraries.
@@ -48,8 +50,9 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
    - Also for SuperLearner
 - create.Learner() - option to pass in custom grid, e.g. when you want to use a restricted set of hyperparameter combinations.
 - Random hyperparameter search, possibly via create.Learner()
-- SL meta-learner should work even if some learners are NAs.
-- Multinomial classification - integrate origami wrappers
+- Bayesian hyperparameter search
+- AutoML like [h2o](https://blog.h2o.ai/2017/06/automatic-machine-learning/) or others
+
 
 
 **Architecture**
