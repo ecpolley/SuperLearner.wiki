@@ -82,6 +82,7 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 
 **Screeners**
 
+- Check that all screening functions exist before fitting any screeners. Allows for faster debugging.
 - Screening by correlation could be improved for binary outcomes (polychoric).
 
 **Performance**
