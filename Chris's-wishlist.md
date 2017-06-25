@@ -71,8 +71,11 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - test_wrapper() to run a battery of standard tests on each wrapper.
 - 90%+ test coverage
 - Metalearner functions in method.R should be in separate files.
+- Function to list all methods, like listWrappers() (or add to listWrappers()).
 - Metalearner functions need documentation and examples.
 - Review ?SuperLearner and ?CV.Superlearner.
+- Display CV iteration at the beginning of each fold.
+- Report CV time elapsed at the end of each fold.
 - Move all wrappers into R/wrappers
 - Move all screeners into R/screeners
 - Pass [linting](/jimhester/lintr)
