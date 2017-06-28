@@ -94,6 +94,7 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - Time each algorithm, report time and percentage of total computation time.
 - Fix learners that save model data in their objects unnecessarily, increasing RAM. (via Jeremy)
 - Time full function execution automatically.
+- Parallel prediction
 - Rcpp implementation if it will help with anything
     * screen.corP and screen.corRank on large+wide datasets may benefit
 
