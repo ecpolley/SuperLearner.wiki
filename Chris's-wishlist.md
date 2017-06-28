@@ -99,7 +99,8 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
     * screen.corP and screen.corRank on large+wide datasets may benefit
 
 ## Low priority
-- Support OpenML
+
+- Support OpenML: https://arxiv.org/abs/1701.01293
 - Diversity metrics, e.g. Yule's Q-statistic.
     * See Meynet, J., & Thiran, J. P. (2010). Information theoretic combination of pattern classifiers. Pattern Recognition, 43(10), 3412-3421.
     * Unclear how to implement or if this is actually useful.
