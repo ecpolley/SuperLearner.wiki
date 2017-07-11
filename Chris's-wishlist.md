@@ -48,6 +48,7 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
    - And ability to add repeats after the initial fit.
 - sl_fit_libraries and sl_analyze_libraries for fitting & analyzing sets of libraries.
 - Iteratively add learners to the ensemble, esp. for cumulative analysis and iterative hyperparameter optimization
+   - Or remove learners (e.g. overfitting ones)
 - RF-style permutation-based variable importance analysis for SL and CV.SL
 - CV.SuperLearner with multiple meta-learners fit for comparison.
    - Also for SuperLearner
