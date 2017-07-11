@@ -28,6 +28,9 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - Weight table for CV.SuperLearner (see ck37r::cvsl_weights)
 - Better default output for print.CV.SuperLearner
 - Overfitting diagnostic(s)
+    * Estimated training set error for each learner
+    * Ratio & absolute difference with test set error?
+    * Meta-learner support to set overfitting learners to zero weight (e.g. when using TMLE rather than CV-TMLE)?
 
 **Visualization**
 
