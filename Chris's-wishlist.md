@@ -56,8 +56,7 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 - Random hyperparameter search, possibly via create.Learner()
 - Bayesian hyperparameter search
 - AutoML like [h2o](https://blog.h2o.ai/2017/06/automatic-machine-learning/) or others
-
-
+- Apply multiple screeners in a sequence.
 
 **Architecture**
 
