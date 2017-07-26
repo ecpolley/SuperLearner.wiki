@@ -41,6 +41,8 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
 
 **Methodology**
 
+- Option to return training split-specific fits, to support revere SL.
+- Option to not re-fit to full data, to support reverse SL.
 - SL meta-learner should work even if some learners are NAs.
 - Multinomial classification - integrate origami wrappers
 - Support for repeated cross-validation
@@ -53,7 +55,7 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
    - Also for SuperLearner
 - create.Learner() - option to pass in custom grid, e.g. when you want to use a restricted set of hyperparameter combinations.
 - Random hyperparameter search, possibly via create.Learner()
-- Bayesian hyperparameter search
+- More hyperparameter search: rHyperband, bayesian
 - AutoML like [h2o](https://blog.h2o.ai/2017/06/automatic-machine-learning/), TPOT, etc.
 - Apply multiple screeners in a sequence.
 - Data pre-processing step prior to feature selection.
