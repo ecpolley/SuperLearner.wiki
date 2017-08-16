@@ -6,6 +6,7 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
     * h2o wrappers via Erin
     * [LightGBM](https://github.com/Microsoft/LightGBM)
     * [Rborist](https://github.com/suiji/Arborist)
+    * [Adaptive Lasso](http://ricardoscr.github.io/how-to-adaptive-lasso.html)
     * mxnet
     * [keras](https://github.com/rstudio/keras)
     * naive bayes (klaR and/or e1071; draft is in SuperLearnerExtra)
