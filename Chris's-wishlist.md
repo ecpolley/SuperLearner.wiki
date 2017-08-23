@@ -17,6 +17,7 @@ This is @ck37's draft wishlist, generally under revision. Feel free to add/edit.
     * sparsediscrim (https://github.com/ramhiser/sparsediscrim)
 - SL.nnet - expose more key arguments for hyperparameter search
 - SL.knn - clean up documentation, stop() for gaussian
+- SL.rpartPrune - integrate with SL.rpart to reduce code duplication.
 - SL.caret
     - Incorporate some of David Benkeser's changes from [his SL lecture](https://github.com/benkeser/sllecture/blob/master/sllecture.Rmd#combining-super-learner-with-the-caret-package)
 - Best single variable benchmark as described on [Win Vector](http://www.win-vector.com/blog/2015/09/isyourmodelgoingtowork/)
